@@ -1,5 +1,5 @@
 # 💫 About Me:
-👨‍💻 I’m currently working on  <br>- UWB-based indoor localization & SLAM rover  <br>- Autonomous navigation and mapping systems  <br>- Real-time robotics control using embedded systems  <br><br>🤝 I’m looking to collaborate on  <br>- Robotics + AI integration projects  <br>- Swarm robotics & multi-agent systems  <br>- Embodied AI & Vision-Language-Action (VLA) systems  <br><br>🛠️ I’m looking for help with  <br>- Building real-world robotics solutions from concept to deployment  <br>- Scaling robotics systems for practical applications  <br>- Collaborating on impactful hardware + AI projects  <br><br>🌱 I’m currently learning  <br>- ROS 2 (Humble) deeply  <br>- UWB localization (ToF, TDoA, least squares)  <br>- SLAM + navigation systems  <br>- Vision-Language-Action (VLA) models  <br>- NVIDIA Isaac Sim for robotics simulation  <br><br>💬 Ask me about  <br>- Building robots from scratch (hardware + software)  <br>- Turning ideas into working robotic systems  <br>- AI-driven robotics and real-world deployment challenges  <br><br>⚡ Fun fact  <br>- The real magic isn’t just building robots — it’s making them understand, decide, and interact with the world
+👨‍💻 I’m currently working on  <br>- UWB-based indoor localization & SLAM rover  <br>- Autonomous navigation and mapping systems  <br>- Real-time robotics control using embedded systems  <br><br>🤝 I’m looking to collaborate on  <br>- Robotics + AI integration projects  <br>- Swarm robotics & multi-agent systems  <br>- Embodied AI & Vision-Language-Action (VLA) systems  <br><br>🛠️ I’m looking for help with  <br>- Building real-world robotics solutions from concept to deployment  <br>- Scaling robotics systems for practical applications  <br>- Collaborating on impactful hardware + AI projects  <br><br>🌱 I’m currently learning  <br>- ROS 2 (Humble) deeply  <br>- UWB localization (ToF, TDoA, least squares)  <br>- SLAM + navigation systems  <br>- Vision-Language-Action (VLA) models  <br>- NVIDIA Isaac Sim for robotics simulation  <br><br>💬 Ask me about  <br>- Building robots from scratch (hardware + software)  <br>- Turning ideas into working robotic systems  <br>- AI-driven robotics and real-world deployment challenges  <br>
 
 
 ## 🌐 Socials:
@@ -15,9 +15,7 @@
 
 ![](https://streak-stats.demolab.com?user=sanketnarale&theme=dark)
 
-![](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=sanketnarale&theme=dark&layout=compact)
 
----
 
 
 ---
