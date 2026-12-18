@@ -11,10 +11,6 @@
 
 
 
-![](https://streak-stats.demolab.com?user=sanketnarale&theme=dark)
-
-
-
 
 ---
 
